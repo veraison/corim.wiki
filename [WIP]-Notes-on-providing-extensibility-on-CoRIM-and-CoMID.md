@@ -14,3 +14,11 @@ The Veraison base CoRIM and CoMID packages defines the native structure.
 
 A new element which can be a composite element (like structure)  
 
+## Options for Extensions
+
+### Option - 1
+
+#### Handling extensions for basic data type
+
+* Modify the data type to `interface` to handle extensibility ( if not already defined as an interface)
+*  
